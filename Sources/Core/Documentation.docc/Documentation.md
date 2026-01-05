@@ -50,4 +50,4 @@ You can override this value if you want an another content.
 ### Resources
 
 - Specification on [ZeroHeight](https://zeroheight.com/1186e1705/p/71a76b-segmented-gauge)
-- Desing on [Figma](https://www.figma.com/design/0QchRdipAVuvVoDfTjLrgQ/Spark-Component-Specs?node-id=60972-1300)
+- Design on [Figma](https://www.figma.com/design/0QchRdipAVuvVoDfTjLrgQ/Spark-Component-Specs?node-id=60972-1300)
